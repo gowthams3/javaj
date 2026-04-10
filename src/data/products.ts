@@ -94,7 +94,7 @@ export const products: Product[] = [
 export const brandInfo = {
   maxvolt: {
     name: "Maxvolt",
-    tagline: "Unleash Your Energy",
+    tagline: "Feel the Real Spark",
     description: "Maxvolt is the ultimate energy drink for those who refuse to slow down. With a powerful blend of natural caffeine, B-vitamins, and electrolytes, every can delivers explosive energy and razor-sharp focus.",
     colorClass: "maxvolt" as const,
   },

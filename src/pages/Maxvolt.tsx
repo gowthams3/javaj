@@ -9,11 +9,6 @@ import ProductCard from "@/components/ProductCard";
 import ScrollAnimator from "@/components/ScrollAnimator";
 import { products, brandInfo } from "@/data/products";
 
-/* ══════════════════════════════════════════════════════
-   MAXVOLT FLAVOR DATA
-   Replace `image` paths with your actual flavor can images.
-   Falls back to brandPs[index] product images if not set.
-══════════════════════════════════════════════════════ */
 const FLAVORS = [
   {
     id:          "spark-lime",
@@ -28,7 +23,6 @@ const FLAVORS = [
     intensity:   82,
     tags:        ["Citrus","Electric","Crisp"],
     mood:        "FOCUS",
-    /* Replace with: import sparkLimeImg from "@/assets/maxvolt-spark-lime.png" */
     image:       "/images/maxvolt-spark-lime.png",
   },
   {
