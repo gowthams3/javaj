@@ -188,11 +188,11 @@ const Footer = () => {
           </p>
           <div style={{ display:"flex", gap:"1.5rem" }}>
             {["Privacy Policy", "Terms of Use"].map(t => (
-              <a key={t} href="#" style={{ fontSize:".78rem", color:"rgba(255,255,255,.22)", textDecoration:"none", transition:"color .2s" }}
+              <Link key={t} to="/privacy-policy" style={{ fontSize:".78rem", color:"rgba(255,255,255,.22)", textDecoration:"none", transition:"color .2s" }}
                 onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color="rgba(255,255,255,.55)"; }}
                 onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color="rgba(255,255,255,.22)"; }}>
                 {t}
-              </a>
+              </Link>
             ))}
           </div>
         </div>

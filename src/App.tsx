@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { lazy, Suspense } from "react";
 import Index from "./pages/Index";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 const Products = lazy(() => import("./pages/Products"));
 const Maxvolt = lazy(() => import("./pages/Maxvolt"));
@@ -37,6 +38,7 @@ const App = () => (
             <Route path="/js" element={<JS />} />
             <Route path="/about" element={<About />} />
             <Route path="/distributor" element={<Distributor />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
